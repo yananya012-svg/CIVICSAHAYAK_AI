@@ -1,0 +1,7 @@
+scheme_name,category,state,min_age,max_age,max_income,education,description,documents,official_website
+PM Scholarship Scheme,Education,All India,18,25,250000,College,Financial assistance for eligible students pursuing higher education,"Aadhaar Card;Income Certificate;Bank Passbook;Marksheet",https://scholarships.gov.in
+National Scholarship Portal Scheme,Education,All India,18,30,250000,College,Scholarship support for eligible students pursuing higher education,"Aadhaar Card;Income Certificate;Bank Account;Academic Certificate",https://scholarships.gov.in
+UP Scholarship,Education,Uttar Pradesh,16,30,200000,College,Scholarship assistance for eligible students studying in Uttar Pradesh,"Aadhaar Card;Income Certificate;Domicile Certificate;Marksheet;Bank Passbook",https://scholarship.up.gov.in
+PM Kisan,Agriculture,All India,18,100,9999999,Any,Income support program for eligible farmer families,"Aadhaar Card;Bank Account;Land Records",https://pmkisan.gov.in
+Skill India Training,Skill Development,All India,18,45,9999999,Any,Skill development and vocational training opportunities,"Aadhaar Card;Education Certificate",https://www.skillindia.gov.in
+Startup India,Entrepreneurship,All India,18,60,9999999,Any,Support and resources for eligible entrepreneurs and startups,"Aadhaar Card;Business Details;Bank Details",https://www.startupindia.gov.in
